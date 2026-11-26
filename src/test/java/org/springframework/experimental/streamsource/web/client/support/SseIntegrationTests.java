@@ -7,7 +7,7 @@ import java.util.List;
 import http.server.HttpServer;
 import http.server.TomcatHttpServer;
 import io.spring.streamsource.Source;
-import io.spring.streamsource.task.ActiveSource;
+import io.spring.streamsource.task.SourceTask;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
@@ -101,7 +101,7 @@ class SseIntegrationTests {
 				throw response.createException();
 			}
 			ServerSentEventSource<String> source = new ServerSentEventSource<>(request.getURI(), response.getBody());
-			return ActiveSource.fromSource(source).start();
+			return SourceTask.fromSource(source).start();
 		}, false);
 	}
 
