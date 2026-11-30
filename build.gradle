@@ -6,7 +6,7 @@ plugins {
 
 ext {
 	springVersion = '7.0.9'
-	streamSourceVersion = '0.8.0-SNAPSHOT'
+	streamSourceVersion = '0.8.0'
 	junitVersion = '6.0.3'
 	log4jVersion = '2.25.5'
 }
